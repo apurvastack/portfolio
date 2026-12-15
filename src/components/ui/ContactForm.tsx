@@ -16,7 +16,7 @@ export default function ContactForm() {
 
   const field = "w-full rounded-xl border border-border bg-card px-4 py-2.5 text-sm outline-none focus:border-accent transition-colors";
   return (
-    <form onSubmit={submit} className="mt-10 grid gap-4 max-w-xl">
+    <form onSubmit={submit} className="mt-10 grid w-full max-w-xl gap-4 text-left">
       <label className="grid gap-1.5 text-sm text-muted">Name
         <input required value={f.name} onChange={set("name")} className={field} autoComplete="name" />
       </label>
@@ -26,10 +26,10 @@ export default function ContactForm() {
       <label className="grid gap-1.5 text-sm text-muted">Message
         <textarea required rows={5} value={f.message} onChange={set("message")} className={field} />
       </label>
-      <button className="justify-self-start rounded-full pill-grad px-6 py-2.5 text-sm font-medium hover:opacity-90 transition">
+      <button className="justify-self-center rounded-full pill-grad px-6 py-2.5 text-sm font-medium hover:opacity-90 transition">
         Send message
       </button>
-      <p className="text-xs text-muted">Opens your email app with the message pre-filled.</p>
+      <p className="text-center text-xs text-muted">Opens your email app with the message pre-filled.</p>
     </form>
   );
 }

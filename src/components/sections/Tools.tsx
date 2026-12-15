@@ -4,7 +4,7 @@ import { tools, skillGroups } from "@/data/profile";
 export default function Tools() {
   return (
     <Section id="tools" eyebrow="My Favorite Craft" title="Product Skills That" accent="Power My Work">
-      <div className="flex flex-wrap justify-center gap-4">
+      <div className="mx-auto flex max-w-[700px] flex-wrap justify-center gap-4">
         {tools.map((t) => (
           <div key={t.name} className="flex h-40 w-28 flex-col items-center justify-center gap-3 rounded-[999px] border border-border bg-black/50 transition hover:-translate-y-1 hover:border-accent">
             <span className="grid h-12 w-12 place-items-center rounded-full bg-gradient-to-br from-blue to-accent text-xl">{t.icon}</span>
